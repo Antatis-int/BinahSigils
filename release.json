@@ -1,5 +1,5 @@
 {
-  "current": "public-source",
+  "current": "gpl-code",
   "history": {
     "prison-edge": "1.0.0",
     "chain-performance": "1.1.0",
@@ -8,6 +8,7 @@
     "joint-seal": "1.1.3",
     "lock-chain-recipes": "1.1.4",
     "chain-ingredient": "1.1.5",
-    "public-source": "1.1.6"
+    "public-source": "1.1.6",
+    "gpl-code": "1.1.7"
   }
 }

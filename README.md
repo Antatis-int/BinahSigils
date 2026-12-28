@@ -35,6 +35,6 @@ Windows 执行 `gradlew.bat build`，Linux 或 macOS 执行 `./gradlew build`。
 
 ## 许可与同人声明
 
-原创代码以 [Mozilla Public License 2.0](LICENSE) 发布。分发受 MPL 约束的二进制时，须告知接收者如何获得对应受许可源码，包括对受许可文件的修改。单独编写、未包含受许可代码的新文件可以采用其他许可。
+自 **1.1.7** 起，本项目的原创代码、着色器源码、构建逻辑、脚本、玩法数据及配置采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。分发受该协议约束的改版时，请保留许可和版权声明，注明修改，并按 GPL 第 3 版提供对应源码。此前已发布的 [1.1.6](https://github.com/Antatis-int/BinahSigils/tree/v1.1.6) 仍适用该版本发布时的许可。
 
-同人美术、模型、名称、角色设定及其他第三方内容不在代码许可范围内。请在复用或再分发素材前核实相关权利。详见 [NOTICE.md](NOTICE.md)。
+同人美术、贴图、模型、音效和角色设定不在代码许可范围内。请在复用或再分发素材前核实相关权利。详见 [NOTICE.md](NOTICE.md)。

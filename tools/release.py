@@ -24,7 +24,7 @@ def verify(jar,v):
     if jar.name!='BinahSigils-1.20.1-'+v+'.jar':raise ValueError(jar)
     with ZipFile(jar) as z:
         if z.testzip():raise ValueError('Corrupt JAR')
-        if b'Mozilla Public License Version 2.0' not in z.read('LICENSE') or b'license="MPL-2.0"' not in z.read('META-INF/mods.toml'):raise ValueError('License')
+        if b'GNU GENERAL PUBLIC LICENSE' not in z.read('LICENSE') or b'license="GPL-3.0-only"' not in z.read('META-INF/mods.toml'):raise ValueError('License')
         toml=z.read('META-INF/mods.toml').decode().split('[[mods]]')[1].split('[[dependencies.')[0]
         for k,t in dict(version=v,modId='binah_sigils',authors='EsKaler, ChatGPT',displayName='BinahSigils').items():
             if f'{k}="{t}"' not in toml.splitlines():raise ValueError(k)
