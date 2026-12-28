@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [{ "type": "binah_sigils:recipes_enabled" }],
+  "category": "equipment",
+  "pattern": [
+    "GNG",
+    "ISI",
+    "GNG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "N": { "item": "minecraft:netherite_block" },
+    "I": { "item": "minecraft:iron_bars" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "binah_sigils:lock",
+    "count": 1
+  }
+}

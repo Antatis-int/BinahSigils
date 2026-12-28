@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [{ "type": "binah_sigils:recipes_enabled" }],
+  "category": "equipment",
+  "pattern": [
+    "GDG",
+    "NSN",
+    "GDG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "N": { "item": "minecraft:netherite_block" },
+    "D": { "item": "minecraft:chain" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "binah_sigils:chain",
+    "count": 1
+  }
+}

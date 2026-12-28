@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [{ "type": "binah_sigils:recipes_enabled" }],
+  "category": "equipment",
+  "pattern": [
+    "GBG",
+    "GSG",
+    "GBG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "B": { "item": "minecraft:netherite_block" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "binah_sigils:pillar",
+    "count": 1
+  }
+}

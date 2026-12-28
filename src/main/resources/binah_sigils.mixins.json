@@ -1,0 +1,41 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.binah.sigils.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "PrisonPlayer",
+    "PrisonMovement",
+    "ChargeClock",
+    "CooldownClock",
+    "LockedUse",
+    "LockedInteraction",
+    "CooldownOwner",
+    "CooldownInterval",
+    "IronClock",
+    "IronMob", "IronDelay",
+    "StunPackets",
+    "SigilReforging",
+    "SigilLootRule",
+    "SigilAugmenting",
+    "SigilGemSlots",
+    "SigilSocketGuard",
+    "SigilWithdrawal",
+    "SigilSocketCache"
+  ],
+  "client": [
+    "SigilSocketLabel",
+    "StunKeys",
+    "StunLook",
+    "PillarLighting",
+    "PillarAppearance",
+    "PillarChargeAppearance",
+    "YsmPillarPose",
+    "YsmPillarSlot",
+    "YsmPillarAction",
+    "CastSubtitle"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
+
+

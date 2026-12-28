@@ -1,0 +1,74 @@
+{
+  "fairy_fire": {
+    "subtitle": "subtitles.binah_sigils.fairy_fire",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:entity.player.attack.sweep"
+      }
+    ]
+  },
+  "pillar_charge": {
+    "subtitle": "subtitles.binah_sigils.pillar_charge",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.beacon.activate"
+      }
+    ]
+  },
+  "pillar_fire": {
+    "subtitle": "subtitles.binah_sigils.pillar_fire",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:entity.firework_rocket.launch"
+      }
+    ]
+  },
+  "pillar_impact": {
+    "subtitle": "subtitles.binah_sigils.pillar_impact",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.anvil.land"
+      }
+    ]
+  },
+  "pillar_shockwave": {
+    "subtitle": "subtitles.binah_sigils.pillar_shockwave",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:entity.generic.explode"
+      }
+    ]
+  },
+  "lock": {
+    "subtitle": "subtitles.binah_sigils.lock",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.iron_trapdoor.close"
+      }
+    ]
+  },
+  "lock_ready": {
+    "subtitle": "subtitles.binah_sigils.lock_ready",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.beacon.power_select"
+      }
+    ]
+  },
+  "chain": {
+    "subtitle": "subtitles.binah_sigils.chain",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.chain.place"
+      }
+    ]
+  }
+}
